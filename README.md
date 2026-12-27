@@ -115,7 +115,7 @@ pip install deepspeed  # Optional for inference acceleration
 
 ## ⚙️ Merging + Inference
 
-> 📝 Refer to `runs/` for example scripts. Logging results helps identify the best alpha. You can find more details for inference in https://github.com/EvolvingLMMs-Lab/lmms-eva .
+> 📝 Refer to `runs/` for example scripts. Logging results helps identify the best alpha. You can find more details for inference in https://github.com/EvolvingLMMs-Lab/lmms-eval .
 
 ### 🧪 Run Merge Script
 
